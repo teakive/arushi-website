@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arushi Sarkar | Marketing, Luxury and Brand Storytelling</title>
+<meta name="description" content="Arushi Sarkar, PGDM student at IMT Ghaziabad, building a career in luxury marketing and brand management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1d1f;--ink2:#2a2a2d;--ink3:#38383c;--pink:#ff5fa2;--blush:#ffd6e6;--rose:#ff8fbf;--white:#fff;--mute:#b9b3b8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--white);font-family:Inter,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.serif{font-family:'Playfair Display',Georgia,serif}
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:rgba(29,29,31,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.07)}
+.logo{font-family:'Playfair Display',serif;font-style:italic;font-size:1.4rem;color:var(--pink)}
+nav a{margin-left:26px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);transition:.25s}
+nav a:hover{color:var(--pink)}
+section{padding:110px 5vw;max-width:1180px;margin:auto}
+.eyebrow{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--pink);margin-bottom:18px}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500;line-height:1.08}
+h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:26px}
+h2 em,h1 em{color:var(--pink);font-style:italic}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px;padding-top:140px;position:relative}
+.hero h1{font-size:clamp(3rem,8.5vw,6.8rem);margin-bottom:22px}
+.hero p.lead{font-size:1.12rem;max-width:520px;color:#e9e4e8;margin-bottom:30px}
+.btns a{display:inline-block;padding:13px 28px;border-radius:40px;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;margin-right:12px;transition:.25s}
+.btn1{background:var(--pink);color:var(--ink);font-weight:600}.btn1:hover{background:var(--white)}
+.btn2{border:1px solid var(--pink);color:var(--pink)}.btn2:hover{background:var(--pink);color:var(--ink)}
+.stats{display:flex;gap:34px;margin-top:44px;flex-wrap:wrap}
+.stat b{display:block;font-family:'Playfair Display',serif;font-size:2.3rem;color:var(--pink);line-height:1}
+.stat span{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.poster{position:relative;aspect-ratio:3/4;border-radius:220px 220px 18px 18px;background:linear-gradient(160deg,#ff5fa2 0%,#ff8fbf 48%,#ffd6e6 100%);overflow:hidden;box-shadow:0 40px 80px rgba(255,95,162,.25)}
+.poster svg{position:absolute;inset:0;width:100%;height:100%}
+.poster .tag{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-family:'Playfair Display',serif;font-style:italic;color:var(--ink);font-size:1.15rem}
+.marquee{overflow:hidden;white-space:nowrap;background:var(--pink);color:var(--ink);padding:16px 0;font-family:'Playfair Display',serif;font-style:italic;font-size:1.5rem}
+.marquee div{display:inline-block;animation:scroll 28s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.two p{color:#e0dade;margin-bottom:16px}
+.pill{display:inline-block;margin:4px 6px 4px 0;padding:6px 16px;border:1px solid var(--ink3);border-radius:30px;font-size:.82rem;color:var(--blush)}
+.tl{border-left:1px solid var(--ink3);margin-left:14px}
+.item{position:relative;padding:0 0 46px 40px}
+.item::before{content:attr(data-n);position:absolute;left:-17px;top:-2px;width:34px;height:34px;border-radius:50%;background:var(--ink);border:1px solid var(--pink);color:var(--pink);font-size:.8rem;display:grid;place-items:center;font-family:'Playfair Display',serif}
+.item small{display:block;color:var(--pink);letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;margin-bottom:6px}
+.item h3{font-family:'Playfair Display',serif;font-weight:500;font-size:1.5rem;margin-bottom:8px}
+.item p{color:#d9d3d8;max-width:640px}
+.item .big{display:inline-block;margin-top:10px;font-family:'Playfair Display',serif;font-size:1.9rem;color:var(--pink)}
+.item .big span{font-family:Inter;font-size:.78rem;color:var(--mute);letter-spacing:.12em;text-transform:uppercase;margin-left:8px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--ink2);border:1px solid var(--ink3);border-radius:16px;padding:30px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--pink)}
+.card h3{font-family:'Playfair Display',serif;font-weight:500;font-size:1.35rem;margin-bottom:10px;color:var(--pink)}
+.card p{color:#d3cdd2;font-size:.95rem}
+.mood{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:14px}
+.tile{position:relative;border-radius:16px;overflow:hidden;display:flex;align-items:flex-end;padding:18px;font-family:'Playfair Display',serif;font-style:italic;font-size:1.3rem;color:var(--ink);background-size:cover;background-position:center}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile span{position:relative;z-index:2;background:rgba(255,255,255,.82);padding:4px 14px;border-radius:30px}
+.t1{grid-column:span 2;grid-row:span 2;background:linear-gradient(150deg,#ff5fa2,#ffd6e6)}
+.t2{background:linear-gradient(150deg,#ffd6e6,#ffffff)}
+.t3{background:linear-gradient(150deg,#ff8fbf,#ffd6e6)}
+.t4{background:linear-gradient(200deg,#38383c,#ff5fa2)}
+.t5{background:linear-gradient(150deg,#ffffff,#ffd6e6)}
+.t6{grid-column:span 4;background:linear-gradient(110deg,#ff8fbf,#ff5fa2)}
+.goal{display:flex;gap:22px;align-items:baseline;border-top:1px solid var(--ink3);padding:24px 0}
+.goal b{font-family:'Playfair Display',serif;font-style:italic;font-size:1.5rem;color:var(--pink);min-width:170px}
+.goal p{color:#dcd6db}
+.contact{text-align:center;padding-bottom:90px}
+.contact h2{font-size:clamp(2.4rem,7vw,5rem)}
+footer{text-align:center;padding:36px 5vw 50px;color:var(--mute);font-size:.82rem;border-top:1px solid var(--ink3)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.hero,.two,.grid3{grid-template-columns:1fr}.poster{max-width:340px;margin:auto}.mood{grid-template-columns:repeat(2,1fr)}.t1,.t6{grid-column:span 2}.t4{grid-column:span 1}nav a{margin-left:14px;font-size:.66rem}.goal{flex-direction:column;gap:6px}section{padding:80px 6vw}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#top">A. Sarkar</a><nav><a href="#story">Story</a><a href="#work">Work</a><a href="#mood">Mood</a><a href="#next">Next</a><a href="#contact">Contact</a></nav></header>
+
+<section class="hero" id="top">
+ <div>
+  <div class="eyebrow">PGDM 2026-28 · IMT Ghaziabad & IMT Dubai</div>
+  <h1>Arushi <em>Sarkar</em></h1>
+  <p class="lead">Future luxury marketer. I build events, campaigns and brand moments people remember, and I want to do it for the houses that define taste.</p>
+  <div class="btns"><a class="btn1" href="#contact">Get in touch</a><a class="btn2" href="#work">See my work</a></div>
+  <div class="stats">
+   <div class="stat"><b>500+</b><span>Xposure registrations</span></div>
+   <div class="stat"><b>300</b><span>Conference attendees</span></div>
+   <div class="stat"><b>₹5,000+</b><span>Funds raised</span></div>
+  </div>
+ </div>
+ <div class="poster reveal">
+  <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+   <g opacity=".85">
+    <path d="M150 70 L150 100 M142 100 H158 M146 100 L132 200 M154 100 L168 200 M132 200 H168 M128 200 L112 320 M172 200 L188 320 M112 320 H188 M138 150 H162 M130 200 Q150 175 170 200 M118 290 Q150 245 182 290"/>
+    <path d="M60 340 V300 H78 V340 M80 340 V280 H98 V340 M200 340 V270 H220 V340 M222 340 V300 H240 V340 M30 340 H270" opacity=".6"/>
+   </g>
+   <circle cx="238" cy="70" r="26" fill="#fff" stroke="none" opacity=".55"/>
+  </svg>
+  <div class="tag">Paris to New York, one brand story at a time</div>
+ </div>
+</section>
+
+<div class="marquee"><div>Luxury Marketing &nbsp;·&nbsp; Paris &nbsp;·&nbsp; New York &nbsp;·&nbsp; Brand Storytelling &nbsp;·&nbsp; Pop Culture &nbsp;·&nbsp; Consumer Insight &nbsp;·&nbsp; Events &nbsp;·&nbsp; Luxury Marketing &nbsp;·&nbsp; Paris &nbsp;·&nbsp; New York &nbsp;·&nbsp; Brand Storytelling &nbsp;·&nbsp; Pop Culture &nbsp;·&nbsp; Consumer Insight &nbsp;·&nbsp; Events &nbsp;·&nbsp;</div></div>
+
+<section id="story">
+ <div class="two">
+  <div class="reveal"><div class="eyebrow">The story so far</div><h2>From a small stage to <em>the big brand</em> question.</h2></div>
+  <div class="reveal">
+   <p>I grew up in Kolkata and studied at Brainware University, where I first learned how much a well-run event can say about a brand. Today I am a PGDM student in the Dual Country Program at IMT Ghaziabad, with my next chapter at IMT Dubai.</p>
+   <p>I am drawn to luxury, where every detail, from a campaign to a shoe sole, is a deliberate choice. I like asking why people choose what they choose, and then turning the answer into a story worth telling.</p>
+   <p><span class="pill">Luxury marketing</span><span class="pill">Brand management</span><span class="pill">Events</span><span class="pill">Social media</span><span class="pill">Design</span><span class="pill">Sponsorship</span></p>
+  </div>
+ </div>
+</section>
+
+<section id="work">
+ <div class="eyebrow reveal">Experience</div><h2 class="reveal">Built <em>one project</em> at a time.</h2>
+ <div class="tl">
+  <div class="item reveal" data-n="1"><small>Undergraduate · Brainware University</small><h3>International Conference, 2 days</h3><p>Organised a two-day international conference with speakers from across the world. Secured sponsors including TT-Edugraph, Friends FM, Adda 24/7 and Sasta Sundar.</p><div class="big">300<span>attendees</span></div></div>
+  <div class="item reveal" data-n="2"><small>Muskurahat Foundation</small><h3>Crowdfunding Intern</h3><p>Worked on crowdfunding for an NGO supporting underprivileged children and earned the Star Level Intern badge.</p><div class="big">₹5,000+<span>raised</span></div></div>
+  <div class="item reveal" data-n="3"><small>2026 · PRISM, IMT Ghaziabad</small><h3>Xposure: national photography event</h3><p>Part of the PRISM team that ran Xposure, working across design, marketing and sponsorship to drive registrations.</p><div class="big">500+<span>registrations</span></div></div>
+  <div class="item reveal" data-n="4"><small>Now · PRISM, IMT Ghaziabad</small><h3>Junior Member, design and communications</h3><p>PRISM runs IMT Ghaziabad's official social media and PR. I work on design, marketing and sponsorship for campus events.</p></div>
+ </div>
+</section>
+
+<section>
+ <div class="eyebrow reveal">How I think</div><h2 class="reveal">Three lenses I <em>bring</em> to a brand.</h2>
+ <div class="grid3">
+  <div class="card reveal"><h3>The signature</h3><p>Great luxury brands own one unmistakable detail. I study how they build it, protect it and keep it consistent across markets.</p></div>
+  <div class="card reveal"><h3>The consumer</h3><p>I look at what people notice, want and share, and why. Behaviour first, then the campaign.</p></div>
+  <div class="card reveal"><h3>The moment</h3><p>Events and content live or die on timing. I like planning the details so the moment feels effortless.</p></div>
+ </div>
+</section>
+
+<section id="mood">
+ <div class="eyebrow reveal">Mood board</div><h2 class="reveal">What <em>inspires</em> me.</h2>
+ <div class="mood reveal">
+  <div class="tile t1"><img src="images/paris.jpg" alt="" onerror="this.remove()"><span>Paris</span></div>
+  <div class="tile t2"><img src="images/runway.jpg" alt="" onerror="this.remove()"><span>Runway</span></div>
+  <div class="tile t3"><img src="images/pop.jpg" alt="" onerror="this.remove()"><span>Pop culture</span></div>
+  <div class="tile t4"><img src="images/newyork.jpg" alt="" onerror="this.remove()"><span>New York</span></div>
+  <div class="tile t5"><img src="images/beauty.jpg" alt="" onerror="this.remove()"><span>Beauty</span></div>
+  <div class="tile t6"><img src="images/luxury.jpg" alt="" onerror="this.remove()"><span>Luxury craft</span></div>
+ </div>
+</section>
+
+<section id="next">
+ <div class="eyebrow reveal">What's next</div><h2 class="reveal">The road <em>ahead.</em></h2>
+ <div class="goal reveal"><b>Now</b><p>Marketing major with a Finance minor at IMT Ghaziabad, building a profile in campaigns, design and sponsorship.</p></div>
+ <div class="goal reveal"><b>Dubai</b><p>Next term at IMT Dubai, with a summer internship planned there.</p></div>
+ <div class="goal reveal"><b>Beyond</b><p>A career in luxury marketing and brand management, with houses like Dior and L'Oréal as the dream.</p></div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="eyebrow reveal">Your move</div>
+ <h2 class="reveal">Let's make something <em>unforgettable.</em></h2>
+ <div class="btns reveal"><a class="btn1" href="mailto:tiasmail613@gmail.com">Email me</a><a class="btn2" href="https://www.linkedin.com/in/arushi-sarkar-152101260" target="_blank" rel="noopener">LinkedIn</a></div>
+</section>
+<footer>Merci · Thank you · धन्यवाद · Designed by Arushi Sarkar, 2026</footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
